@@ -89,7 +89,7 @@ Available for software, data/AI, QA and product internships from January 2027, r
 - **GridForecast** — Electricity demand projection to 2050 with Linear Regression and SVR, trained on simulated 1990–2024 data. Python, scikit-learn, Next.js.
 - **Sistem Pakar Listrik** — Household electricity audit expert system using Sugeno fuzzy logic, with fully transparent step-by-step calculations.
 - **BakeryStore** — Bakery management system and storefront: real-time catalog plus an admin dashboard for inventory with CSV export. React, Firebase.
-- **Pamantiak Web** — Registration platform and admin panel for the SMAN 7 Padang alumni reunion. Next.js 14 + Firebase.
+- **Pamantiak Web** — Registration platform and admin panel for the SMAN 7 Padang alumni reunion. Next.js, TypeScript, Firebase.
 
 ---
 
