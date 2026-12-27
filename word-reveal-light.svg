@@ -19,5 +19,5 @@
     .d15 { animation-delay: 1.36s; }
   </style>
   <text x="440" y="44" text-anchor="middle" fill="#1F2328"><tspan class="w d1">I </tspan><tspan class="w d2">build </tspan><tspan class="w d3">web </tspan><tspan class="w d4">platforms </tspan><tspan class="w d5">that </tspan><tspan class="w d6">end </tspan><tspan class="w d7">up</tspan></text>
-  <text x="440" y="90" text-anchor="middle" fill="#1F2328"><tspan class="w d8">in </tspan><tspan class="w d9">people's </tspan><tspan class="w d10">daily </tspan><tspan class="w d11">work </tspan><tspan class="w d12" fill="#035B71">— </tspan><tspan class="w d13" fill="#035B71">not </tspan><tspan class="w d14" fill="#035B71">just </tspan><tspan class="w d15" fill="#035B71">demos.</tspan></text>
+  <text x="440" y="90" text-anchor="middle" fill="#1F2328"><tspan class="w d8">in </tspan><tspan class="w d9">people's </tspan><tspan class="w d10">daily </tspan><tspan class="w d11">work </tspan><tspan class="w d12" fill="#D42F22">— </tspan><tspan class="w d13" fill="#D42F22">not </tspan><tspan class="w d14" fill="#D42F22">just </tspan><tspan class="w d15" fill="#D42F22">demos.</tspan></text>
 </svg>

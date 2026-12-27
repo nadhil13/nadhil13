@@ -1,0 +1,6 @@
+{
+  "name": "profile-film",
+  "private": true,
+  "scripts": { "preview": "remotion studio src/index.tsx", "render": "remotion render src/index.tsx projects out --sequence --image-format=png" },
+  "dependencies": { "@remotion/cli": "^4.0.0", "react": "^19.0.0", "react-dom": "^19.0.0", "remotion": "^4.0.0" }
+}
