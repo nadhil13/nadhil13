@@ -1,0 +1,9 @@
+The fonts in this folder are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+
+Archivo            Copyright The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+Caveat             Copyright The Caveat Project Authors (https://github.com/googlefonts/caveat)
+JetBrains Mono     Copyright The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+Plus Jakarta Sans  Copyright The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+Unbounded          Copyright The Unbounded Project Authors (https://github.com/w3f/unbounded)
+
+The files were subset to Latin characters and to the weights this site uses.
