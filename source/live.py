@@ -1,4 +1,4 @@
-"""Draws the live GitHub card from the GitHub API. Run by .github/workflows/live.yml every hour.
+"""Draws the live GitHub card from the GitHub API. Run by .github/workflows/live.yml on a schedule that GitHub may delay.
 If any request fails the script stops, so the last correct card stays online."""
 import datetime as dt, json, os, sys, urllib.request
 from glyphs import text, width

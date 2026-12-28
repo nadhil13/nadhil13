@@ -3,7 +3,7 @@ import {AbsoluteFill, Composition, Easing, Img, continueRender, delayRender, int
 
 const STEP = 70, SHIFT = 24, W = 1080, H = 560;
 const P = [
-  {n: 'PERFORMA ITPLN', r: 'Intern · PRP ITPLN', f: '29 KPI indicators, 22 work units, and 71 automated tests', t: 'React · Node.js · SQLite', i: 'performa.jpg', bg: '#2F5BEA', c: '#FFFFFF', h: '#FFD54A'},
+  {n: 'PERFORMA ITPLN', r: 'Intern · PRP ITPLN', f: '30 KPI indicators, 22 work units, and 71 automated tests', t: 'React · Node.js · SQLite', i: 'performa.jpg', bg: '#2F5BEA', c: '#FFFFFF', h: '#FFD54A'},
   {n: 'Warehouse Material Return', r: 'Intern · PLN ULP Tabing', f: 'Web and Android app with an official PLN award', t: 'React · TypeScript · Firebase', i: 'pln-award.jpg', bg: '#141414', c: '#F1F0EC', h: '#8EE59B'},
   {n: 'GridForecast', r: 'Machine learning', f: 'Demand projected to 2050 from simulated data', t: 'Python · scikit-learn · Next.js', i: 'gridforecast.jpg', bg: '#FFD54A', c: '#111111', h: '#B3261E'},
   {n: 'Sistem Pakar Listrik', r: 'Expert system', f: 'Home electricity audit with 9 fuzzy logic rules', t: 'React · Vite · Recharts', i: 'sistem-pakar-listrik.jpg', bg: '#157A40', c: '#FFFFFF', h: '#FFD54A'},

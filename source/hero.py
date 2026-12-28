@@ -9,7 +9,7 @@ ROLES = [
     ('swe', 'Engineering', 'Software Engineer', '#E8392B', 'Built PERFORMA ITPLN, a KPI platform for 22 university work units with 71 automated tests.'),
     ('data', 'Data & AI', 'Data & AI Enthusiast', '#1F9D55', 'Built GridForecast: two scikit-learn models that project electricity demand from simulated data.'),
     ('qa', 'Quality', 'Software QA', '#F0459A', 'Tested 77 accounts and 375 test documents in SIPETRI, a campus reporting system.'),
-    ('pba', 'Product', 'Product & Business Analyst', '#2F5BEA', 'Turned KPI files into one workflow: 29 indicators, 4 Balanced Scorecard perspectives.'),
+    ('pba', 'Product', 'Product & Business Analyst', '#2F5BEA', 'Turned KPI files into one workflow: 30 indicators, 4 Balanced Scorecard perspectives.'),
 ]
 FACTS = ['1st Place, National Engineering Olympiad 2024', 'Official PLN Award 2026', 'Google Student Ambassador, Class of 2025',
          '2nd Place, National Mathematics Olympiad 2024', 'Software Quality Lab Assistant since 2024']

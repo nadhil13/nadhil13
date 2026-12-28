@@ -11,7 +11,7 @@
 <a href="https://portfolio-omega-ten-o1q0isz57l.vercel.app/"><img src="assets/btn-portfolio-3d.svg" height="56" alt="3D Portfolio"></a>
 <a href="https://nadhil-portfolio-five.vercel.app/CV-Muhammad-Nadhil-Arsy-Al-Wafi.pdf"><img src="assets/btn-cv.svg" height="56" alt="Download CV"></a>
 <a href="https://www.linkedin.com/in/muhammadnadhilarsy/"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"></a>
-<a href="mailto:nadhil564@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email me"></a>
+<a href="mailto:nadhilarsy@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email me"></a>
 
 </div>
 
@@ -21,7 +21,7 @@
 
 - **[PERFORMA ITPLN](https://github.com/nadhil13/IKU-KPI)**: KPI platform for ITPLN's Planning & Development Centre. Balanced Scorecard scoring engine, submission review workflow, per-unit data isolation, audit trail, PDF and Excel reports, and 71 automated tests. React + Vite, Node.js REST API, SQLite.
 - **[PLN ULP Tabing App](https://github.com/nadhil13/pln-ulp-tabing)**: Warehouse material-return management with an approval workflow, inventory, and PDF and Excel reports, on web and Android. Built during my PLN internship; received an award. React, TypeScript, Firebase, Capacitor.
-- **[GridForecast](https://github.com/nadhil13/GridForecast)**: Electricity demand projection to 2050 with Linear Regression and SVR, trained on simulated 1990–2024 data. Python, scikit-learn, Next.js.
+- **[GridForecast](https://github.com/nadhil13/GridForecast)** ([demo](https://grid-forecast.vercel.app/)): Electricity demand projection to 2050 with Linear Regression and SVR, trained on simulated 1990–2024 data. Python, scikit-learn, Next.js.
 - **[Sistem Pakar Listrik](https://github.com/nadhil13/sistem-pakar-listrik)**: Household electricity audit expert system using Sugeno fuzzy logic, with fully transparent step-by-step calculations.
 - **[BakeryStore](https://github.com/nadhil13/bakerystore)**: Bakery management system and storefront: real-time catalog plus an admin dashboard for inventory with CSV export. React, Firebase.
 - **[Pamantiak Web](https://github.com/nadhil13/pamantiak-web)**: Registration platform and admin panel for the SMAN 7 Padang alumni reunion. Next.js, TypeScript, Firebase.
@@ -30,7 +30,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nadhil13/nadhil13/live/live-mobile.svg">
-  <img src="https://raw.githubusercontent.com/nadhil13/nadhil13/live/live.svg" width="100%" alt="GitHub activity card, redrawn every hour from the GitHub API: contributions, active days, public repositories, languages and latest pushes">
+  <img src="https://raw.githubusercontent.com/nadhil13/nadhil13/live/live.svg" width="100%" alt="GitHub activity card, redrawn several times a day from the GitHub API: contributions, active days, public repositories, languages and latest pushes">
 </picture>
 
 ## About Me
@@ -47,13 +47,13 @@
 
 I'm Nadhil, a final-year Informatics Engineering student at ITPLN (GPA 3.81/4.00) from Padang, West Sumatra.
 
-I build software for real operations. At ITPLN's Planning & Development Centre, I built PERFORMA ITPLN, a full-stack KPI platform (React, Node.js REST API, SQLite, 71 automated tests) that covers 29 indicators and 22 university units, where each unit sees only its own data. At PLN ULP Tabing, I replaced a manual warehouse returns process with a web and Android app that received an award from the unit.
+I build software for real operations. At ITPLN's Planning & Development Centre, I built PERFORMA ITPLN, a full-stack KPI platform (React, Node.js REST API, SQLite, 71 automated tests) that covers 30 indicators and 22 university units, where each unit sees only its own data. At PLN ULP Tabing, I replaced a manual warehouse returns process with a web and Android app that received an award from the unit.
 
 Alongside that, I work as a laboratory assistant (Software Coordinator division) at the Software Architecture & Quality Lab. From May to July 2026 I was also a remote, part-time Personal & Operational Assistant for Joseph Saputra, and as a Google Student Ambassador I organized 2 campus events with about 120 participants each.
 
 I also compete in olympiads: 1st place in the National Engineering Olympiad 2024, 2nd place in the National Mathematics Olympiad 2024, and gold and silver medals in mathematics and chemistry. Same habit, different arena: hard problems, taken apart cleanly.
 
-Available for software, data/AI, QA and product internships from January 2027, ready to work on site in Jakarta: nadhil564@gmail.com
+Available for software, data/AI, QA and product internships from January 2027, ready to work on site in Jakarta: nadhilarsy@gmail.com
 
 ## Experience
 
@@ -99,3 +99,5 @@ Full history, certifications, and awards are on my [LinkedIn](https://www.linked
 <img src="https://komarev.com/ghpvc/?username=nadhil13&label=Profile%20views&color=E8392B&style=flat-square" alt="Profile views"/>
 
 </div>
+
+<sub>Code in this repository is under the [MIT License](LICENSE). Photos and personal text are not. See [NOTICE.md](NOTICE.md).</sub>
